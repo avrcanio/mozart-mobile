@@ -1,0 +1,3 @@
+U porukama sada možete proširiti i sažeti označene odjeljke teksta. Tako možete otvoriti samo detalje koji vas zanimaju.
+
+Za ovu verziju aplikacije Ordino potreban je iOS 15 ili noviji.
