@@ -55,15 +55,15 @@ Implemented <short description>.
 
 ## App Store Connect (TestFlight Upload)
 
-- App Store Connect API key file is stored locally (do not commit): `~/.private_keys/AuthKey_3DFVS3AZCM.p8`
-- Issuer ID: `46ffd31e-7b4f-4b55-ad86-647eff2e672e`
-- Key ID: `3DFVS3AZCM`
-- Upload IPA with API key (requires Issuer ID from App Store Connect):
+- The App Store Connect API key (`AuthKey_<KEY_ID>.p8`) is kept only on the build machine in `~/.private_keys/`. Never commit it; `secrets/`, `*.p8` and `hosts.yml` are git-ignored.
+- Key ID and Issuer ID are kept with the key on the build machine, not in this repository. Export them in the shell before uploading.
+- Upload IPA with API key:
 
 ```bash
-cd /Volumes/External-home/Projects/mozart-mobile
+export ASC_KEY_ID=<key id>
+export ASC_ISSUER_ID=<issuer id>
 xcrun altool --upload-app --type ios \
-  -f "build/ios/ipa/Ordino.ipa" \
-  --apiKey "3DFVS3AZCM" \
-  --apiIssuer "46ffd31e-7b4f-4b55-ad86-647eff2e672e"
+  -f "build/ios/ipa/<App>.ipa" \
+  --apiKey "$ASC_KEY_ID" \
+  --apiIssuer "$ASC_ISSUER_ID"
 ```

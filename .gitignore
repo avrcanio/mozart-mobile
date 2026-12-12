@@ -56,5 +56,10 @@ app.*.map.json
 .env.playstore
 .env.local
 
+# Credentials: never commit signing keys, API keys or CLI auth files
+secrets/
+*.p8
+hosts.yml
+
 # Xcode — SwiftPM resolution under workspace (local, not shared across machines)
 ios/**/xcshareddata/swiftpm/
