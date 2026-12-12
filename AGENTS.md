@@ -1,5 +1,15 @@
 # Repository Agent Notes
 
+## Issue-driven development
+
+- Start every development task with an approved GitHub issue. Read the issue and discussion, confirm the approved scope and acceptance criteria, and ask the owner if approval or scope is unclear.
+- Create a dedicated branch from the current target branch for each issue. Push only to the issue branch. Never push directly to `main`.
+- Open a pull request for all repository changes. Include `Closes #N` on its own line in the PR body, replacing `N` with the issue number.
+- Run relevant local checks, including `flutter analyze --fatal-infos --fatal-warnings` and `flutter test`. Monitor strict CI on the latest PR commit. Resolve failures without weakening checks or suppressing diagnostics.
+- Reviewers should reuse valid evidence and avoid repeating completed reviews. Fix confirmed, safe, in-scope findings directly on the issue branch, rerun affected checks and verify CI on the updated PR.
+- Keep the issue updated with the PR link, verification results, blockers and owner decisions. Never publish credentials or sensitive operational details in commits, logs, attachments or GitHub discussions.
+- Obtain explicit owner approval before expanding scope, merging or deploying. Approval for one action does not authorize the others. Passing CI alone does not authorize a merge or deployment.
+
 ## Review Policy
 
 - Do not use Kluster review tools in this repository.
