@@ -8,7 +8,7 @@ Mobile purchase, mailbox, and dashboard client for the Mozart backend, branded a
 
 ## Overview
 
-- Flutter app for Android and iOS
+- Flutter app for Android and iOS 15.0 or later. The upgrade to Flutter 3.50.3 ends support for iOS 13 and 14.
 - Native app identity: `hr.finestar.ordino`
 - Token-based authentication against the existing Django API
 - Dashboard, mailbox, and purchase-order workflows
@@ -47,6 +47,10 @@ flutter run --dart-define=MOZART_API_BASE_URL=https://your-backend.example.com
 flutter pub get
 flutter run
 ```
+
+For iOS, open `ios/Runner.xcworkspace` in Xcode. Keep
+`ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved` under version
+control and review any changes to its pins with the dependency update.
 
 ## Verification
 

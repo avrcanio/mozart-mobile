@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Single visual language on phones: Material 3 / Android-style adaptations
 /// for ink splash, touch targets, and page transitions on both Android and iOS.

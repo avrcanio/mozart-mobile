@@ -37,9 +37,8 @@ class DashboardState {
 }
 
 class DashboardController extends ValueNotifier<DashboardState> {
-  DashboardController({required DashboardRepository repository})
-      : _repository = repository,
-        super(const DashboardState.initial());
+  DashboardController({required this._repository})
+      : super(const DashboardState.initial());
 
   final DashboardRepository _repository;
 

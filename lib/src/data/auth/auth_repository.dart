@@ -7,11 +7,10 @@ import 'models/user_profile_dto.dart';
 
 class AuthRepository {
   AuthRepository({
-    required ApiClient apiClient,
-    required AuthStorage storage,
+    required this._apiClient,
+    required this._storage,
     this.logoutPath,
-  })  : _apiClient = apiClient,
-        _storage = storage;
+  });
 
   final ApiClient _apiClient;
   final AuthStorage _storage;

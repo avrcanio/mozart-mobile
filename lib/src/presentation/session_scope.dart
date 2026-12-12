@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../data/auth/auth_repository.dart';
 import '../domain/user_session.dart';
@@ -47,9 +47,8 @@ class SessionState {
 
 class SessionController extends ValueNotifier<SessionState> {
   SessionController({
-    required AuthRepository authRepository,
-  })  : _authRepository = authRepository,
-        super(const SessionState.initial());
+    required this._authRepository,
+  }) : super(const SessionState.initial());
 
   final AuthRepository _authRepository;
 

@@ -74,9 +74,8 @@ class PurchaseOrderDetailState {
 
 class PurchaseOrderDetailController
     extends ValueNotifier<PurchaseOrderDetailState> {
-  PurchaseOrderDetailController({required PurchaseOrderRepository repository})
-    : _repository = repository,
-      super(const PurchaseOrderDetailState.initial());
+  PurchaseOrderDetailController({required this._repository})
+    : super(const PurchaseOrderDetailState.initial());
 
   final PurchaseOrderRepository _repository;
 

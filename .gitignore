@@ -61,5 +61,6 @@ secrets/
 *.p8
 hosts.yml
 
-# Xcode — SwiftPM resolution under workspace (local, not shared across machines)
-ios/**/xcshareddata/swiftpm/
+# Share only the Swift package pins used by the Runner workspace.
+ios/**/xcshareddata/swiftpm/*
+!ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved

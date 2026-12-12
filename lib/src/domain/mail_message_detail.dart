@@ -108,7 +108,7 @@ String _prepareRenderableHtml(String html) {
       .trim();
 
   final hasMeaningfulHtml = RegExp(
-    r'<(p|div|span|table|tr|td|ul|ol|li|img|a|br|strong|b|em|i|h[1-6])\b',
+    r'<(p|div|span|table|tr|td|ul|ol|li|img|a|br|strong|b|em|i|h[1-6]|details|summary)\b',
     caseSensitive: false,
   ).hasMatch(normalized);
   if (hasMeaningfulHtml) {

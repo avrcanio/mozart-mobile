@@ -61,9 +61,8 @@ class MailboxState {
 }
 
 class MailboxController extends ValueNotifier<MailboxState> {
-  MailboxController({required MailboxRepository repository})
-      : _repository = repository,
-        super(const MailboxState.initial());
+  MailboxController({required this._repository})
+      : super(const MailboxState.initial());
 
   final MailboxRepository _repository;
 

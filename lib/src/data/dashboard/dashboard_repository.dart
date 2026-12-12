@@ -5,10 +5,9 @@ import '../../domain/purchase_order_filters.dart';
 
 class DashboardRepository {
   DashboardRepository({
-    required MailboxRepository mailboxRepository,
-    required PurchaseOrderRepository purchaseOrderRepository,
-  })  : _mailboxRepository = mailboxRepository,
-        _purchaseOrderRepository = purchaseOrderRepository;
+    required this._mailboxRepository,
+    required this._purchaseOrderRepository,
+  });
 
   final MailboxRepository _mailboxRepository;
   final PurchaseOrderRepository _purchaseOrderRepository;

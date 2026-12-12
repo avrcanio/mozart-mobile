@@ -9,8 +9,7 @@ import 'models/supplier_dto.dart';
 import 'models/warehouse_dto.dart';
 
 class PurchaseOrderRepository {
-  PurchaseOrderRepository({required ApiClient apiClient})
-    : _apiClient = apiClient;
+  PurchaseOrderRepository({required this._apiClient});
 
   final ApiClient _apiClient;
 

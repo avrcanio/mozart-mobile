@@ -5,7 +5,7 @@ import 'models/mail_message_detail_dto.dart';
 import 'models/mail_message_dto.dart';
 
 class MailboxRepository {
-  MailboxRepository({required ApiClient apiClient}) : _apiClient = apiClient;
+  MailboxRepository({required this._apiClient});
 
   final ApiClient _apiClient;
 

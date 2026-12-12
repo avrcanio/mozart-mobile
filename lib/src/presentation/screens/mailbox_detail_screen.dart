@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_html/flutter_html.dart';
 import 'package:intl/intl.dart';
@@ -7,6 +7,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../data/mailbox/mailbox_repository.dart';
 import '../../domain/mail_message_detail.dart';
 import '../../domain/user_session.dart';
+import '../html/details_html_extension.dart';
 import '../mailbox_detail_controller.dart';
 
 class MailboxDetailScreen extends StatelessWidget {
@@ -338,6 +339,7 @@ class _MailHtmlContent extends StatelessWidget {
         ),
       },
       extensions: [
+        const DetailsHtmlExtension(),
         TagExtension(
           tagsToExtend: const {'img'},
           builder: (extensionContext) {

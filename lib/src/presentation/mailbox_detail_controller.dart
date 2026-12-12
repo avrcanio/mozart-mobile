@@ -37,9 +37,8 @@ class MailboxDetailState {
 }
 
 class MailboxDetailController extends ValueNotifier<MailboxDetailState> {
-  MailboxDetailController({required MailboxRepository repository})
-      : _repository = repository,
-        super(const MailboxDetailState.initial());
+  MailboxDetailController({required this._repository})
+      : super(const MailboxDetailState.initial());
 
   final MailboxRepository _repository;
 
